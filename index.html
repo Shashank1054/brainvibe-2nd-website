@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brainvibe</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background-color: #0b0b0f;
+      color: white;
+      overflow-x: hidden;
+    }
+    header {
+      background: rgba(0, 0, 0, 0.6);
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+    header h1 {
+      font-size: 1.5rem;
+      margin: 0;
+      letter-spacing: 1px;
+      font-weight: 600;
+    }
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #4db8ff;
+    }
+    section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      position: relative;
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+      background-attachment: fixed;
+    }
+    .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.5);
+    }
+    section h2 {
+      z-index: 1;
+      font-size: 3rem;
+      margin: 0;
+      line-height: 1.2;
+    }
+    section p {
+      z-index: 1;
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 20px auto 0;
+      line-height: 1.5;
+      color: #ccc;
+    }
+    .bg1 { background-image: url('/rot.denoiser.0001-2.jpg'); }
+    .bg2 { background-image: url('/rot.denoiser.0009-2.jpg'); }
+    .bg3 { background-image: url('/rot.denoiser.0010-2.jpg'); }
+    .bg4 { background-image: url('/rot.denoiser.0011-2.jpg'); }
+    footer {
+      background: #0b0b0f;
+      padding: 40px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Brainvibe</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="bg1" id="about">
+    <div class="overlay"></div>
+    <h2>Think Smarter</h2>
+    <p>Brainvibe helps you see and understand brain data in a clear and meaningful way.</p>
+  </section>
+
+  <section class="bg2" id="services">
+    <div class="overlay"></div>
+    <h2>Advanced Brain Scans</h2>
+    <p>Accurate, fast, and accessible brain analysis for better decisions.</p>
+  </section>
+
+  <section class="bg3">
+    <div class="overlay"></div>
+    <h2>For Professionals</h2>
+    <p>Tools designed for researchers, doctors, and mental health experts.</p>
+  </section>
+
+  <section class="bg4" id="contact">
+    <div class="overlay"></div>
+    <h2>Contact Us</h2>
+    <p>Get in touch to learn more about Brainvibe's technology and services.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Brainvibe. All rights reserved.
+  </footer>
+</body>
+</html>
